@@ -1,0 +1,450 @@
+@font-face {
+    font-family: 'BergstenaDecorated';
+    src: url('fonts/BergstenaDecorated_PERSONAL_USE_ONLY.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "BadComa";
+    src: url("fonts/Bad Coma.ttf") format("truetype");
+}
+
+/* SATOSHI 
+Regular */
+@font-face {
+    font-family: "Satoshi";
+    src: url("fonts/Satoshi-Regular.otf") format("opentype");
+    font-weight: 400;
+
+}
+
+/* Italic */
+@font-face {
+    font-family: "Satoshi";
+    src: url("fonts/Satoshi-Italic.otf") format("opentype");
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Bold */
+@font-face {
+    font-family: "Satoshi";
+    src: url("fonts/Satoshi-Bold.otf") format("opentype");
+    font-weight: 700;
+}
+
+/* Bold Italic */
+@font-face {
+    font-family: "Satoshi";
+    src: url("fonts/Satoshi-BoldItalic.otf") format("opentype");
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* Black */
+@font-face {
+    font-family: "Satoshi";
+    src: url("fonts/Satoshi-Black.otf") format("opentype");
+    font-weight: 900;
+}
+
+
+body {
+    background-color: black;
+      background-image: url("img/Fondos/Fondo 1.jpg");
+}
+
+.portada-h1 {
+    position: absolute;
+    top: 2.5%;
+    left: 2%;
+    font-family: 'BergstenaDecorated';
+    font-size: 145px;
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 1px black;
+}
+
+.portada-h2 {
+    position: absolute;
+    top: 10%;
+    font-family: "BadComa", sans-serif;
+    font-size: 190px;
+    color: #F35151;
+    line-height: 0.6;
+}
+
+.Portada {
+    position: relative;
+    height: 100vh;
+    background-image: url("img/Fondos/Portada.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+.Nombre-icons {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+}
+
+.nombre {
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-size: 18px;
+    color: white;
+    text-transform: uppercase;
+    -webkit-text-stroke: 1px black;
+}
+
+.icons {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.icons img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    display: block;
+}
+
+.titulo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.subtitulo {
+    position: absolute;
+    top: 55px;
+    left: 137px;
+    font-family: 'BergstenaDecorated';
+    font-size: 47px;
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 0.2px black;
+}
+
+.Sub-derecha {
+    position: absolute;
+    top: 2px;
+    right: 20px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.Seccion1 {
+    position: relative;
+}
+
+.linea {
+    position: absolute;
+    top: 80px;
+    left: 22%;
+    right: 22%;
+    height: 1px;
+    background-color: white;
+
+}
+
+.imagen-seccion {
+    position: absolute;
+    top: 200px;
+    left: -25px;
+    right: 50px;
+    transform: translateX(50px);
+    width: 1365px;
+    height: 700px;
+    background-image: url("img/Revista/Creditos.png");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.boton-mas {
+    margin: 20px auto 0 auto;
+    padding: 28px 40px;
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    background: linear-gradient(to right, #F35151, #C71616);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: absolute;
+    top: 920px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.boton-mas:hover {
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.flecha-arriba {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: #F35151;
+    border-radius: 10px;
+}
+
+.flecha-arriba:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateX(-50%) scale(1.05);
+}
+
+.parrafo {
+    position: absolute;
+    top: 180px;
+    left: -17px;
+    font-family: "Satoshi";
+    font-size: 25px;
+    color: white;
+    text-align: left;
+    max-width: 800px;
+    margin: 20px 0 0 40px;
+    line-height: 1.2;
+}
+
+.lista-numerada {
+    position: absolute;
+    top: 420px;
+    left: 40px;
+    font-family: "Satoshi", sans-serif;
+    font-size: 25px;
+    color: white;
+    line-height: 1.2;
+    max-width: 800px;
+}
+
+.lista-numerada li {
+    margin-bottom: 10px;
+}
+
+.imagen-parrafo {
+    position: absolute;
+    top: 200px;
+    left: 850px;
+    width: 550px;
+}
+
+.imagen-portada {
+    position: absolute;
+    top: 650px;
+    left: 20px;
+    width: 665px;
+}
+
+.imagen-creditos {
+    position: absolute;
+    top: 650px;
+    right: 2px;
+    width: 665px;
+}
+
+.imagen-ilustracion {
+    position: absolute;
+    top: 1140px;
+    left: 20px;
+    width: 665px;
+}
+
+.imagen-contraportada {
+    position: absolute;
+    top: 1140px;
+    right: 2px;
+    width: 665px;
+}
+
+.imagen-murcielago {
+    position: absolute;
+    top: 1550px;
+    left: 20px;
+    width: 665px;
+}
+
+.titulo2 {
+    position: absolute;
+    top: 1850px;
+    left: 20px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.subtitulo2 {
+    position: absolute;
+    top: 1880px;
+    left: 137px;
+    font-family: 'BergstenaDecorated';
+    font-size: 47px;
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 0.2px black;
+}
+
+.Sub-derecha2 {
+    position: absolute;
+    top: 1830px;
+    right: 20px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.linea2 {
+    position: absolute;
+    top: 1920px;
+    left: 22%;
+    right: 15%;
+    height: 1px;
+    background-color: white;
+
+}
+
+.imagen-2 {
+    position: absolute;
+    top: 2000px;
+    left: -25px;
+    right: 50px;
+    transform: translateX(50px);
+    width: 1365px;
+    height: 700px;
+    background-image: url("img/Vinilo/vinilo frente.png");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.parrafo2 {
+    position: absolute;
+    top: 700px;
+    font-family: "Satoshi";
+    font-size: 25px;
+    color: white;
+    width: 90%;
+    margin: 20px auto 0 auto;
+    line-height: 1.3;
+    left: -20px;
+    right: 100px;
+}
+
+.video-vinilo {
+    position: absolute;
+    top: 1390px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 1365px;
+    width: 95%;
+}
+
+.imagen-vinilo {
+    position: absolute;
+    top: 2160px;
+    left: 10px;
+    width: 460px;
+}
+
+.imagen-contraportada2 {
+    position: absolute;
+    top: 2160px;
+    left: 485px;
+    width: 460px;
+}
+
+.imagen-tarjetas {
+    position: absolute;
+    top: 2160px;
+    left: 957px;
+    width: 460px;
+}
+
+.imagen-caras {
+    position: absolute;
+    top: 2519px;
+    left: 10px;
+    width: 103%;
+}
+
+.titulo3 {
+    position: absolute;
+    top: 5400px;
+    left: 25px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.subtitulo3 {
+    position: absolute;
+    top: 5430px;
+    left: 137px;
+    font-family: 'BergstenaDecorated';
+    font-size: 47px;
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 0.2px black;
+}
+
+.Sub-derecha3 {
+    position: absolute;
+    top: 5390px;
+    right: 0px;
+    font-family: "Satoshi";
+    font-size: 50px;
+    color: #F35151;
+    font-weight: 900;
+}
+
+.linea3 {
+    position: absolute;
+    top: 5470px;
+    left: 22%;
+    right: 23%;
+    height: 1px;
+    background-color: white;
+}
+
+.imagen-3 {
+    position: absolute;
+    top: 5550px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 990px;
+    width: 100%;
+    height: auto;
+}
